@@ -1,0 +1,24 @@
+# Build output (the wallet plugin and its tests)
+wallet/build/
+build/
+out/
+.vs/
+CMakeUserPresets.json
+*.asi
+*.pdb
+*.ilk
+*.obj
+*.exe
+
+# Written while the game runs (per installation, never part of the source)
+.data/
+scripts/.data/
+scripts/lib/vicelife/wallet_addr.luau
+*.log
+*.outcomes
+*.outcomes.lock
+*.outcomes.tmp
+
+# Release packages
+dist/
+*.zip

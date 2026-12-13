@@ -1,0 +1,5 @@
+# Keep LF line endings on every checkout. VISE limits a Luau file to 64 KiB,
+# and CRLF would add one byte per line to files that are close to that limit.
+* text=auto eol=lf
+*.asi binary
+*.zip binary

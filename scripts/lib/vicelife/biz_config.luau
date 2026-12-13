@@ -1,0 +1,39 @@
+-- Vice Life business switches (scripts\lib\vicelife\biz_config.luau), read once at load by
+-- scripts\vicelife_business.luau. REAL_TEST, SURVEY, CHECK, PAY_CHECK are TEST switches: keep them false in a game you care about.
+--   REAL_TEST  false, or a place id ("jacobs_tavern"; true means that one): the generic real test there
+--              (lib\vicelife\biz_test.luau), ONE test window with a store copy. 0.4.2: or a list of place
+--              ids, all in that one window ({ "delights", "shore_club", "capri_cc" } with PAD_Y_END 210).
+--   PAD_Y_END  the module clock (s) at which the real test's stand sweep (check 7) ends: every usable stand
+--              is visited once at least, and the sweep never runs longer than 300 s; the test then always
+--              goes on to its other checks and its END line. 0.4.3: every usable stand once each way (the
+--              prompt ahead, at his feet: the A/B; 0.4.4: in the camera's view, at his feet); without the
+--              key 235 (the pad gives Y from about module 80 s to 255 s): for the clubs' window use PAD_Y_END 235.
+--   SURVEY     false, or a list of place ids (lib\vicelife\biz_survey.luau): one short window that visits
+--              each place and logs its census, staff groups, customers, safe-spot candidates and outside
+--              point, with MARK lines for frames. The clubs: { "delights", "shore_club", "capri_cc",
+--              "mount_hailes" }. Ignored while REAL_TEST is on.
+--              0.4.6 (job 16): the shop survey's batches (lib\vicelife\biz_data_shops.luau, research\shops\notes.md
+--              "Recommended first batch"; one window each, the awake pad with no Y presses):
+--              W1 (7 gas stations, a forecourt frame each):
+--                { "convenience_nm_06b", "convenience_sn_02", "convenience_ss_03", "convenience_id_25",
+--                  "convenience_ss_63", "convenience_nb_tpk_05", "convenience_sb_31" }
+--              W2: { "convenience_dn_25", "clothing_dn_25", "jewelry_dn_20", "jewelry_ds_23", "clothesthrift_sn_16" }
+--              W3: { "jewelry_sb_15", "clothing_sb_15", "clothesformal_sb_15", "jewelry_sb_11", "clothessports_sb_39" }
+--              0.4.8 (job 18, after runs 1157, 1158, 1160): W4, the 5 stores to survey again:
+--                { "convenience_dn_25", "jewelry_dn_20", "jewelry_ds_23", "jewelry_sb_15", "clothing_sb_15" }
+--              W5 (optional), the 9 surveyed stores whose stands moved 4 m from the till (the data's stand first):
+--                { "convenience_sn_02", "convenience_ss_03", "convenience_id_25", "convenience_ss_63",
+--                  "convenience_nb_tpk_05", "clothing_dn_25", "clothesthrift_sn_16", "clothesformal_sb_15",
+--                  "clothessports_sb_39" }
+--              0.4.8b (job 20, after runs 1168-1170): W6, the re-check (jewelry_sb_15 again, dn_25's forecourt,
+--              ss_63's moved stand, an outside point for nb_tpk_05 and clothing_dn_25):
+--                { "jewelry_sb_15", "convenience_dn_25", "convenience_ss_63", "convenience_nb_tpk_05", "clothing_dn_25" }
+--   THROW_FORM 0.4.12: "E" (default: the throw-out prompt ON the person he looks at) or "W" (AT the person's point,
+--              placed again when they move); lib\vicelife\biz_look.luau. Both threw out by the pad's Y in run 1185.
+--   CHECK      0.4.12: false, or true on a TEST COPY only: the in-game check of 0.4.12 (lib\vicelife\biz_check.luau),
+--              ONE window with the store copy (Delights at night: a throw-out by Y; the Tavern: walk in, the cover,
+--              the safe by Y with a real money move, leave; a place not owned: no cover). Ignored while REAL_TEST or
+--              SURVEY is on.
+--   PAY_CHECK  0.4.13: false, or true on a TEST COPY only (with wallet 1.1.5): the in-game check of the payment outcomes
+--              (lib\vicelife\pay_check.luau). Ignored while REAL_TEST, SURVEY or CHECK is on.
+return { REAL_TEST = false, PAD_Y_END = 300, SURVEY = false, THROW_FORM = "E", CHECK = false, PAY_CHECK = false }

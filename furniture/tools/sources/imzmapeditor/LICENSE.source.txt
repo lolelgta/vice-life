@@ -1,0 +1,8 @@
+file: LICENSE
+url: https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/c1763fdc28c10a849a5be6f221fab56beb510f46/LICENSE
+repository: https://github.com/TheImZguy/IMZMapEditor (default branch main)
+commit: c1763fdc28c10a849a5be6f221fab56beb510f46 (HEAD of main at fetch time, read with git ls-remote)
+fetched: 2026-12-17T08:37:21Z
+bytes: 1060
+sha256: 3f95c066e06d39e62d1a265a88d0883da1a04109771906476e730a4f877b3f94
+crlf_lines: 0

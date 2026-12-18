@@ -1,0 +1,8 @@
+file: LICENSE
+url: https://raw.githubusercontent.com/0x000NULL/vicehook/460a662e010e83886f339d55c08ce2557f6a6be6/LICENSE
+repository: https://github.com/0x000NULL/vicehook (default branch main)
+commit: 460a662e010e83886f339d55c08ce2557f6a6be6 (HEAD of main at fetch time, read with git ls-remote)
+fetched: 2026-12-17T08:37:19Z
+bytes: 1070
+sha256: 60427ca4ff6796cbc6cb620ceeca02187f6f4e9db3e92bda7119c59fe9a84201
+crlf_lines: 0

@@ -1,0 +1,8 @@
+file: spawnlist.h
+url: https://raw.githubusercontent.com/0x000NULL/vicehook/460a662e010e83886f339d55c08ce2557f6a6be6/menu/spawnlist.h
+repository: https://github.com/0x000NULL/vicehook (default branch main)
+commit: 460a662e010e83886f339d55c08ce2557f6a6be6 (HEAD of main at fetch time, read with git ls-remote)
+fetched: 2026-12-17T08:37:19Z
+bytes: 1733787
+sha256: 107be81821f591fd030f49967ba37d2a153e396e9bcf8316d5d01269bcb1c325
+crlf_lines: 0

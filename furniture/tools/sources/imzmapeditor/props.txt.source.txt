@@ -1,0 +1,8 @@
+file: props.txt
+url: https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/c1763fdc28c10a849a5be6f221fab56beb510f46/data/props.txt
+repository: https://github.com/TheImZguy/IMZMapEditor (default branch main)
+commit: c1763fdc28c10a849a5be6f221fab56beb510f46 (HEAD of main at fetch time, read with git ls-remote)
+fetched: 2026-12-17T08:37:21Z
+bytes: 1374676
+sha256: 9cb324f3621d510a17aeafb6a59708f22b151510ee7619c25e50fc3c3762d679
+crlf_lines: 0

@@ -1,0 +1,8 @@
+file: LICENSE
+url: https://raw.githubusercontent.com/ACDevkit/Kerosene/04aca3f47dc6538de3790174d2b1a9810e328604/LICENSE
+repository: https://github.com/ACDevkit/Kerosene (default branch main)
+commit: 04aca3f47dc6538de3790174d2b1a9810e328604 (HEAD of main at fetch time, read with git ls-remote)
+fetched: 2026-12-17T08:37:20Z
+bytes: 1155
+sha256: b02fe5bfe7a3d44c52223b68621d5455e01a3e0e5694893b59c42a4f1e9ecd18
+crlf_lines: 0

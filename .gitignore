@@ -1,5 +1,6 @@
-# Build output (the wallet plugin and its tests)
+# Build output (the wallet and pointer plugins and their tests, the furniture tests)
 wallet/build/
+pointer/build/
 build/
 out/
 .vs/
@@ -10,10 +11,20 @@ CMakeUserPresets.json
 *.obj
 *.exe
 
+# The one binary kept in the repository: the released mouse plugin (its SHA-256 is in the README and the release notes)
+!plugins/vl_pointer.asi
+
+# Written by the furniture catalogue generator (furniture/tools/gen_catalog.py) and its input lists (fetched, not kept)
+furniture/data/
+furniture/tools/sources/vicehook/spawnlist.h
+furniture/tools/sources/kerosene/objects.txt
+furniture/tools/sources/imzmapeditor/props.txt
+
 # Written while the game runs (per installation, never part of the source)
 .data/
 scripts/.data/
 scripts/lib/vicelife/wallet_addr.luau
+scripts/lib/vicelife/pointer_addr.luau
 *.log
 *.outcomes
 *.outcomes.lock
